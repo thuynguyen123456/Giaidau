@@ -1462,6 +1462,1791 @@
           "isActive": true
         }
       ]
+    },
+    {
+      "groupId": "11.Super Lig",
+      "groupName": "11.Super Lig",
+      "type": 0,
+      "teams": [
+        {
+          "id": "11superlig_001",
+          "name": "Alanyaspor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Alanyaspor_hpol56.png",
+          "localSpriteKey": "11.Super Lig/Alanyaspor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_002",
+          "name": "Amed-SFK",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Amed-SFK_rip49d.png",
+          "localSpriteKey": "11.Super Lig/Amed-SFK",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_003",
+          "name": "Basaksehir",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Basaksehir_v3afjo.png",
+          "localSpriteKey": "11.Super Lig/Basaksehir",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_004",
+          "name": "Besiktas",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Besiktas_sut9dv.png",
+          "localSpriteKey": "11.Super Lig/Besiktas",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_005",
+          "name": "Caykur-Rizespor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Caykur-Rizespor_xhleuj.png",
+          "localSpriteKey": "11.Super Lig/Caykur-Rizespor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_006",
+          "name": "Corum-FK",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Corum-FK_ppubno.png",
+          "localSpriteKey": "11.Super Lig/Corum-FK",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_007",
+          "name": "Erzurumspor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Erzurumspor_xaa1im.png",
+          "localSpriteKey": "11.Super Lig/Erzurumspor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_008",
+          "name": "Eyupspor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Eyupspor_qygkl1.png",
+          "localSpriteKey": "11.Super Lig/Eyupspor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_009",
+          "name": "Fenerbahce",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Fenerbahce_kj07ja.png",
+          "localSpriteKey": "11.Super Lig/Fenerbahce",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_010",
+          "name": "Galatasaray",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Galatasaray_napdxh.png",
+          "localSpriteKey": "11.Super Lig/Galatasaray",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_011",
+          "name": "Gaziantep",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gaziantep_lbmyil.png",
+          "localSpriteKey": "11.Super Lig/Gaziantep",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_012",
+          "name": "Genclerbirligi",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Genclerbirligi_qavzif.png",
+          "localSpriteKey": "11.Super Lig/Genclerbirligi",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_013",
+          "name": "Goztepe-Izmir",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Goztepe-Izmir_nprxtn.png",
+          "localSpriteKey": "11.Super Lig/Goztepe-Izmir",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_014",
+          "name": "Kasimpasa",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kasimpasa_y6xrpr.png",
+          "localSpriteKey": "11.Super Lig/Kasimpasa",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_015",
+          "name": "Kocaelispor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kocaelispor_wx52d0.png",
+          "localSpriteKey": "11.Super Lig/Kocaelispor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_016",
+          "name": "Konyaspor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Konyaspor_amwvuu.png",
+          "localSpriteKey": "11.Super Lig/Konyaspor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_017",
+          "name": "Samsunspor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Samsunspor_sdvv7d.png",
+          "localSpriteKey": "11.Super Lig/Samsunspor",
+          "isActive": true
+        },
+        {
+          "id": "11superlig_018",
+          "name": "Trabzonspor",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Trabzonspor_koqblq.png",
+          "localSpriteKey": "11.Super Lig/Trabzonspor",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "12.Primeira Liga",
+      "groupName": "12.Primeira Liga",
+      "type": 0,
+      "teams": [
+        {
+          "id": "12primeiraliga_001",
+          "name": "Academico-de-Viseu",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Academico-de-Viseu_lyajcm.png",
+          "localSpriteKey": "12.Primeira Liga/Academico-de-Viseu",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_002",
+          "name": "Alverca",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Alverca_jfg5q1.png",
+          "localSpriteKey": "12.Primeira Liga/Alverca",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_003",
+          "name": "Arouca",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Arouca_xkrmds.png",
+          "localSpriteKey": "12.Primeira Liga/Arouca",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_004",
+          "name": "Benfica",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Benfica_zxegdn.png",
+          "localSpriteKey": "12.Primeira Liga/Benfica",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_005",
+          "name": "Casa-Pia-AC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Casa-Pia-AC_of6ttb.png",
+          "localSpriteKey": "12.Primeira Liga/Casa-Pia-AC",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_006",
+          "name": "Estoril",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Estoril_xordhg.png",
+          "localSpriteKey": "12.Primeira Liga/Estoril",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_007",
+          "name": "Estrela-da-Amadora",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Estrela-da-Amadora_wbnuip.png",
+          "localSpriteKey": "12.Primeira Liga/Estrela-da-Amadora",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_008",
+          "name": "Famalicao",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Famalicao_vscirs.png",
+          "localSpriteKey": "12.Primeira Liga/Famalicao",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_009",
+          "name": "FC-Porto",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Porto_pt409h.png",
+          "localSpriteKey": "12.Primeira Liga/FC-Porto",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_010",
+          "name": "Gil-Vicente",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gil-Vicente_om5al3.png",
+          "localSpriteKey": "12.Primeira Liga/Gil-Vicente",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_011",
+          "name": "Maritimo",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Maritimo_kxse6n.png",
+          "localSpriteKey": "12.Primeira Liga/Maritimo",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_012",
+          "name": "Moreirense",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Moreirense_kaknws.png",
+          "localSpriteKey": "12.Primeira Liga/Moreirense",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_013",
+          "name": "Nacional-da-Madeira",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Nacional-da-Madeira_cryz6l.png",
+          "localSpriteKey": "12.Primeira Liga/Nacional-da-Madeira",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_014",
+          "name": "Rio-Ave",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Rio-Ave_pe8oej.png",
+          "localSpriteKey": "12.Primeira Liga/Rio-Ave",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_015",
+          "name": "Santa-Clara",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Santa-Clara_taq24i.png",
+          "localSpriteKey": "12.Primeira Liga/Santa-Clara",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_016",
+          "name": "SC-Braga",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/SC-Braga_uuveij.png",
+          "localSpriteKey": "12.Primeira Liga/SC-Braga",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_017",
+          "name": "Sporting-CP",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sporting-CP_vqbrqm.png",
+          "localSpriteKey": "12.Primeira Liga/Sporting-CP",
+          "isActive": true
+        },
+        {
+          "id": "12primeiraliga_018",
+          "name": "Vitoria-de-Guimaraes",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Vitoria-de-Guimaraes_am0v2u.png",
+          "localSpriteKey": "12.Primeira Liga/Vitoria-de-Guimaraes",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "13.Eredivisie",
+      "groupName": "13.Eredivisie",
+      "type": 0,
+      "teams": [
+        {
+          "id": "13eredivisie_001",
+          "name": "ADO-Den-Haag",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/ADO-Den-Haag_ebf8tt.png",
+          "localSpriteKey": "13.Eredivisie/ADO-Den-Haag",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_002",
+          "name": "Ajax",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Ajax_svjwa8.png",
+          "localSpriteKey": "13.Eredivisie/Ajax",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_003",
+          "name": "AZ-Alkmaar",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/AZ-Alkmaar_omecbp.png",
+          "localSpriteKey": "13.Eredivisie/AZ-Alkmaar",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_004",
+          "name": "Excelsior-Rotterdam",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Excelsior-Rotterdam_onxnve.png",
+          "localSpriteKey": "13.Eredivisie/Excelsior-Rotterdam",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_005",
+          "name": "FC-Groningen",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Groningen_jdgjpf.png",
+          "localSpriteKey": "13.Eredivisie/FC-Groningen",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_006",
+          "name": "FC-Utrecht",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Utrecht_cupqim.png",
+          "localSpriteKey": "13.Eredivisie/FC-Utrecht",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_007",
+          "name": "Feyenoord",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Feyenoord_yna8vl.png",
+          "localSpriteKey": "13.Eredivisie/Feyenoord",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_008",
+          "name": "Fortuna-Sittard",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Fortuna-Sittard_t3p9t6.png",
+          "localSpriteKey": "13.Eredivisie/Fortuna-Sittard",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_009",
+          "name": "Go-Ahead-Eagles",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Go-Ahead-Eagles_ayn0p1.png",
+          "localSpriteKey": "13.Eredivisie/Go-Ahead-Eagles",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_010",
+          "name": "N-E-C-Nijmegen",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/N-E-C-Nijmegen_huilkj.png",
+          "localSpriteKey": "13.Eredivisie/N-E-C-Nijmegen",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_011",
+          "name": "PEC-Zwolle",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/PEC-Zwolle_bghegg.png",
+          "localSpriteKey": "13.Eredivisie/PEC-Zwolle",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_012",
+          "name": "PSV-Eindhoven",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/PSV-Eindhoven_f6uxl9.png",
+          "localSpriteKey": "13.Eredivisie/PSV-Eindhoven",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_013",
+          "name": "SC-Cambuur",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/SC-Cambuur_qqespo.png",
+          "localSpriteKey": "13.Eredivisie/SC-Cambuur",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_014",
+          "name": "sc-Heerenveen",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/sc-Heerenveen_zv7ymx.png",
+          "localSpriteKey": "13.Eredivisie/sc-Heerenveen",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_015",
+          "name": "Sparta-Rotterdam",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sparta-Rotterdam_hjlblw.png",
+          "localSpriteKey": "13.Eredivisie/Sparta-Rotterdam",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_016",
+          "name": "Telstar",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Telstar_jnarmn.png",
+          "localSpriteKey": "13.Eredivisie/Telstar",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_017",
+          "name": "Twente",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Twente_btjao1.png",
+          "localSpriteKey": "13.Eredivisie/Twente",
+          "isActive": true
+        },
+        {
+          "id": "13eredivisie_018",
+          "name": "Willem-II",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Willem-II_c0dfrl.png",
+          "localSpriteKey": "13.Eredivisie/Willem-II",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "14.Jupiler Pro League",
+      "groupName": "14.Jupiler Pro League",
+      "type": 0,
+      "teams": [
+        {
+          "id": "14jupilerproleague_001",
+          "name": "Cercle-Brugge-KSV",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Cercle-Brugge-KSV_ydh03p.png",
+          "localSpriteKey": "14.Jupiler Pro League/Cercle-Brugge-KSV",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_002",
+          "name": "Club-Brugge",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Club-Brugge_rqthdk.png",
+          "localSpriteKey": "14.Jupiler Pro League/Club-Brugge",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_003",
+          "name": "KAA-Gent",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/KAA-Gent_fee3pz.png",
+          "localSpriteKey": "14.Jupiler Pro League/KAA-Gent",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_004",
+          "name": "KRC-Genk",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/KRC-Genk_avnp1j.png",
+          "localSpriteKey": "14.Jupiler Pro League/KRC-Genk",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_005",
+          "name": "KVC-Westerlo",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/KVC-Westerlo_lzmjni.png",
+          "localSpriteKey": "14.Jupiler Pro League/KVC-Westerlo",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_006",
+          "name": "KV-Kortrijk",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/KV-Kortrijk_krg6vp.png",
+          "localSpriteKey": "14.Jupiler Pro League/KV-Kortrijk",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_007",
+          "name": "KV-Mechelen",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/KV-Mechelen_q91xvt.png",
+          "localSpriteKey": "14.Jupiler Pro League/KV-Mechelen",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_008",
+          "name": "Lommel-SK",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Lommel-SK_evglhj.png",
+          "localSpriteKey": "14.Jupiler Pro League/Lommel-SK",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_009",
+          "name": "Oud-Heverlee-Leuven",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Oud-Heverlee-Leuven_asnyyo.png",
+          "localSpriteKey": "14.Jupiler Pro League/Oud-Heverlee-Leuven",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_010",
+          "name": "RAAL-La-Louviere",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/RAAL-La-Louviere_jlmik0.png",
+          "localSpriteKey": "14.Jupiler Pro League/RAAL-La-Louviere",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_011",
+          "name": "Royal-Antwerp-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Royal-Antwerp-FC_gfeh2h.png",
+          "localSpriteKey": "14.Jupiler Pro League/Royal-Antwerp-FC",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_012",
+          "name": "Royal-Charleroi-S-C",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Royal-Charleroi-S-C_uvjlkm.png",
+          "localSpriteKey": "14.Jupiler Pro League/Royal-Charleroi-S-C",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_013",
+          "name": "RSC-Anderlecht",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/RSC-Anderlecht_cydu6t.png",
+          "localSpriteKey": "14.Jupiler Pro League/RSC-Anderlecht",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_014",
+          "name": "Sint-Truidense-VV",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sint-Truidense-VV_xcq5go.png",
+          "localSpriteKey": "14.Jupiler Pro League/Sint-Truidense-VV",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_015",
+          "name": "S-K-Beveren",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/S-K-Beveren_suesfc.png",
+          "localSpriteKey": "14.Jupiler Pro League/S-K-Beveren",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_016",
+          "name": "Standard-Liege",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Standard-Liege_pszrc0.png",
+          "localSpriteKey": "14.Jupiler Pro League/Standard-Liege",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_017",
+          "name": "Union-Saint-Gilloise",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Union-Saint-Gilloise_pww6jc.png",
+          "localSpriteKey": "14.Jupiler Pro League/Union-Saint-Gilloise",
+          "isActive": true
+        },
+        {
+          "id": "14jupilerproleague_018",
+          "name": "Zulte-Waregem",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Zulte-Waregem_wob0pl.png",
+          "localSpriteKey": "14.Jupiler Pro League/Zulte-Waregem",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "15.Scottish Premiership",
+      "groupName": "15.Scottish Premiership",
+      "type": 0,
+      "teams": [
+        {
+          "id": "15scottishpremiership_001",
+          "name": "Aberdeen",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Aberdeen_bq5qms.png",
+          "localSpriteKey": "15.Scottish Premiership/Aberdeen",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_002",
+          "name": "Celtic",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Celtic_slekp3.png",
+          "localSpriteKey": "15.Scottish Premiership/Celtic",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_003",
+          "name": "Dundee",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Dundee_koffnq.png",
+          "localSpriteKey": "15.Scottish Premiership/Dundee",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_004",
+          "name": "Dundee-United",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Dundee-United_hqnshp.png",
+          "localSpriteKey": "15.Scottish Premiership/Dundee-United",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_005",
+          "name": "Falkirk",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Falkirk_zedvmo.png",
+          "localSpriteKey": "15.Scottish Premiership/Falkirk",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_006",
+          "name": "Hearts",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Hearts_ci4n0u.png",
+          "localSpriteKey": "15.Scottish Premiership/Hearts",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_007",
+          "name": "Hibernian",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Hibernian_dgs8su.png",
+          "localSpriteKey": "15.Scottish Premiership/Hibernian",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_008",
+          "name": "Kilmarnock",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kilmarnock_xts6zt.png",
+          "localSpriteKey": "15.Scottish Premiership/Kilmarnock",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_009",
+          "name": "Motherwell",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Motherwell_vlz9sv.png",
+          "localSpriteKey": "15.Scottish Premiership/Motherwell",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_010",
+          "name": "Rangers",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Rangers_jhph1s.png",
+          "localSpriteKey": "15.Scottish Premiership/Rangers",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_011",
+          "name": "St-Johnstone",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/St-Johnstone_impjy9.png",
+          "localSpriteKey": "15.Scottish Premiership/St-Johnstone",
+          "isActive": true
+        },
+        {
+          "id": "15scottishpremiership_012",
+          "name": "St-Mirren",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/St-Mirren_xdffgw.png",
+          "localSpriteKey": "15.Scottish Premiership/St-Mirren",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "16.Greek Super League",
+      "groupName": "16.Greek Super League",
+      "type": 0,
+      "teams": [
+        {
+          "id": "16greeksuperleague_001",
+          "name": "AEK-Athens",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/AEK-Athens_u4he8i.png",
+          "localSpriteKey": "16.Greek Super League/AEK-Athens",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_002",
+          "name": "A-E-Kifisia",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/A-E-Kifisia_jmm2s8.png",
+          "localSpriteKey": "16.Greek Super League/A-E-Kifisia",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_003",
+          "name": "Aris-Thessaloniki",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Aris-Thessaloniki_mhicd5.png",
+          "localSpriteKey": "16.Greek Super League/Aris-Thessaloniki",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_004",
+          "name": "Asteras-Tripolis",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Asteras-Tripolis_tkug5u.png",
+          "localSpriteKey": "16.Greek Super League/Asteras-Tripolis",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_005",
+          "name": "Atromitos",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Atromitos_uh6vjc.png",
+          "localSpriteKey": "16.Greek Super League/Atromitos",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_006",
+          "name": "Iraklis-Thessaloniki",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Iraklis-Thessaloniki_amedba.png",
+          "localSpriteKey": "16.Greek Super League/Iraklis-Thessaloniki",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_007",
+          "name": "Kalamata",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kalamata_tksxxe.png",
+          "localSpriteKey": "16.Greek Super League/Kalamata",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_008",
+          "name": "Levadiakos",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Levadiakos_xnbjgs.png",
+          "localSpriteKey": "16.Greek Super League/Levadiakos",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_009",
+          "name": "OFI",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/OFI_d1i6lb.png",
+          "localSpriteKey": "16.Greek Super League/OFI",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_010",
+          "name": "Olympiacos",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Olympiacos_ylcvvh.png",
+          "localSpriteKey": "16.Greek Super League/Olympiacos",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_011",
+          "name": "Panathinaikos",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Panathinaikos_vfg9az.png",
+          "localSpriteKey": "16.Greek Super League/Panathinaikos",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_012",
+          "name": "Panetolikos",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Panetolikos_v1s48l.png",
+          "localSpriteKey": "16.Greek Super League/Panetolikos",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_013",
+          "name": "PAOK",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/PAOK_dqh1pe.png",
+          "localSpriteKey": "16.Greek Super League/PAOK",
+          "isActive": true
+        },
+        {
+          "id": "16greeksuperleague_014",
+          "name": "Volos-NFC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Volos-NFC_skyei1.png",
+          "localSpriteKey": "16.Greek Super League/Volos-NFC",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "17.Saudi Pro League",
+      "groupName": "17.Saudi Pro League",
+      "type": 0,
+      "teams": [
+        {
+          "id": "17saudiproleague_001",
+          "name": "Abha",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Abha_a6sgmd.png",
+          "localSpriteKey": "17.Saudi Pro League/Abha",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_002",
+          "name": "Al-Ahli",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Ahli_kuxgny.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Ahli",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_003",
+          "name": "Al-Ettifaq",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Ettifaq_j0qpf1.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Ettifaq",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_004",
+          "name": "Al-Faisaly-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Faisaly-FC_yhznpr.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Faisaly-FC",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_005",
+          "name": "Al-Fateh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Fateh_wd5j37.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Fateh",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_006",
+          "name": "Al-Fayha",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Fayha_xcskq9.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Fayha",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_007",
+          "name": "Al-Hazem",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Hazem_vwiixe.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Hazem",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_008",
+          "name": "Al-Hilal",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Hilal_rg4qje.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Hilal",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_009",
+          "name": "Al-Ittihad",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Ittihad_tm4wbs.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Ittihad",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_010",
+          "name": "Al-Khaleej",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Khaleej_ijm8s5.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Khaleej",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_011",
+          "name": "Al-Kholood",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Kholood_wtulrz.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Kholood",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_012",
+          "name": "Al-Nassr",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Nassr_pbm2s9.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Nassr",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_013",
+          "name": "Al-Qadsiah",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Qadsiah_shb7gk.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Qadsiah",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_014",
+          "name": "Al-Riyadh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Riyadh_mzjxkr.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Riyadh",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_015",
+          "name": "Al-Shabab",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Shabab_zmcq7t.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Shabab",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_016",
+          "name": "Al-Taawoun",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Al-Taawoun_yohh24.png",
+          "localSpriteKey": "17.Saudi Pro League/Al-Taawoun",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_017",
+          "name": "Diriyah-Club",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Diriyah-Club_nqdxqg.png",
+          "localSpriteKey": "17.Saudi Pro League/Diriyah-Club",
+          "isActive": true
+        },
+        {
+          "id": "17saudiproleague_018",
+          "name": "Neom-SC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Neom-SC_ztcqv6.png",
+          "localSpriteKey": "17.Saudi Pro League/Neom-SC",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "18.MLS",
+      "groupName": "18.MLS",
+      "type": 0,
+      "teams": [
+        {
+          "id": "18mls_001",
+          "name": "Atlanta-United",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Atlanta-United_vaytga.png",
+          "localSpriteKey": "18.MLS/Atlanta-United",
+          "isActive": true
+        },
+        {
+          "id": "18mls_002",
+          "name": "Austin-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Austin-FC_braxhy.png",
+          "localSpriteKey": "18.MLS/Austin-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_003",
+          "name": "CF-Montreal",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/CF-Montreal_hjgtoo.png",
+          "localSpriteKey": "18.MLS/CF-Montreal",
+          "isActive": true
+        },
+        {
+          "id": "18mls_004",
+          "name": "Charlotte-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Charlotte-FC_ymzrwa.png",
+          "localSpriteKey": "18.MLS/Charlotte-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_005",
+          "name": "Chicago-Fire-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Chicago-Fire-FC_y8wvpp.png",
+          "localSpriteKey": "18.MLS/Chicago-Fire-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_006",
+          "name": "Colorado-Rapids",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Colorado-Rapids_wheiwn.png",
+          "localSpriteKey": "18.MLS/Colorado-Rapids",
+          "isActive": true
+        },
+        {
+          "id": "18mls_007",
+          "name": "Columbus-Crew",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Columbus-Crew_fkjgna.png",
+          "localSpriteKey": "18.MLS/Columbus-Crew",
+          "isActive": true
+        },
+        {
+          "id": "18mls_008",
+          "name": "DC-United",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/DC-United_o8b7ms.png",
+          "localSpriteKey": "18.MLS/DC-United",
+          "isActive": true
+        },
+        {
+          "id": "18mls_009",
+          "name": "FC-Cincinnati",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Cincinnati_lvrt67.png",
+          "localSpriteKey": "18.MLS/FC-Cincinnati",
+          "isActive": true
+        },
+        {
+          "id": "18mls_010",
+          "name": "FC-Dallas",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Dallas_uxe59h.png",
+          "localSpriteKey": "18.MLS/FC-Dallas",
+          "isActive": true
+        },
+        {
+          "id": "18mls_011",
+          "name": "Houston-Dynamo-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Houston-Dynamo-FC_mtqs92.png",
+          "localSpriteKey": "18.MLS/Houston-Dynamo-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_012",
+          "name": "Inter-Miami-CF",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Inter-Miami-CF_mc0h5g.png",
+          "localSpriteKey": "18.MLS/Inter-Miami-CF",
+          "isActive": true
+        },
+        {
+          "id": "18mls_013",
+          "name": "LAFC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/LAFC_d09mxc.png",
+          "localSpriteKey": "18.MLS/LAFC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_014",
+          "name": "Los-Angeles-Galaxy",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Los-Angeles-Galaxy_zh874y.png",
+          "localSpriteKey": "18.MLS/Los-Angeles-Galaxy",
+          "isActive": true
+        },
+        {
+          "id": "18mls_015",
+          "name": "Minnesota-United-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Minnesota-United-FC_zfexfr.png",
+          "localSpriteKey": "18.MLS/Minnesota-United-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_016",
+          "name": "Nashville-SC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Nashville-SC_h7i4ad.png",
+          "localSpriteKey": "18.MLS/Nashville-SC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_017",
+          "name": "New-England-Revolution",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/New-England-Revolution_d7pyxl.png",
+          "localSpriteKey": "18.MLS/New-England-Revolution",
+          "isActive": true
+        },
+        {
+          "id": "18mls_018",
+          "name": "New-York-Red-Bulls",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/New-York-Red-Bulls_zv2eoa.png",
+          "localSpriteKey": "18.MLS/New-York-Red-Bulls",
+          "isActive": true
+        },
+        {
+          "id": "18mls_019",
+          "name": "NYCFC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/NYCFC_set3hs.png",
+          "localSpriteKey": "18.MLS/NYCFC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_020",
+          "name": "Orlando-City",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Orlando-City_orcwlx.png",
+          "localSpriteKey": "18.MLS/Orlando-City",
+          "isActive": true
+        },
+        {
+          "id": "18mls_021",
+          "name": "Philadelphia-Union",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Philadelphia-Union_nj7grk.png",
+          "localSpriteKey": "18.MLS/Philadelphia-Union",
+          "isActive": true
+        },
+        {
+          "id": "18mls_022",
+          "name": "Portland-Timbers",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Portland-Timbers_k7qkhp.png",
+          "localSpriteKey": "18.MLS/Portland-Timbers",
+          "isActive": true
+        },
+        {
+          "id": "18mls_023",
+          "name": "Real-Salt-Lake",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Real-Salt-Lake_brrenj.png",
+          "localSpriteKey": "18.MLS/Real-Salt-Lake",
+          "isActive": true
+        },
+        {
+          "id": "18mls_024",
+          "name": "San-Diego-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/San-Diego-FC_ta7ik6.png",
+          "localSpriteKey": "18.MLS/San-Diego-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_025",
+          "name": "San-Jose-Earthquakes",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/San-Jose-Earthquakes_jmwwtr.png",
+          "localSpriteKey": "18.MLS/San-Jose-Earthquakes",
+          "isActive": true
+        },
+        {
+          "id": "18mls_026",
+          "name": "Seattle-Sounders-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Seattle-Sounders-FC_mhatdx.png",
+          "localSpriteKey": "18.MLS/Seattle-Sounders-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_027",
+          "name": "Sporting-Kansas-City",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sporting-Kansas-City_bkk7h9.png",
+          "localSpriteKey": "18.MLS/Sporting-Kansas-City",
+          "isActive": true
+        },
+        {
+          "id": "18mls_028",
+          "name": "St-Louis-CITY-SC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/St-Louis-CITY-SC_kvrp7r.png",
+          "localSpriteKey": "18.MLS/St-Louis-CITY-SC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_029",
+          "name": "Toronto-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Toronto-FC_lnjdyi.png",
+          "localSpriteKey": "18.MLS/Toronto-FC",
+          "isActive": true
+        },
+        {
+          "id": "18mls_030",
+          "name": "Vancouver-Whitecaps-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Vancouver-Whitecaps-FC_v9ober.png",
+          "localSpriteKey": "18.MLS/Vancouver-Whitecaps-FC",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "19.Brasileirao",
+      "groupName": "19.Brasileirao",
+      "type": 0,
+      "teams": [
+        {
+          "id": "19brasileirao_001",
+          "name": "Athletico-Paranaense",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Athletico-Paranaense_kdjgdj.png",
+          "localSpriteKey": "19.Brasileirao/Athletico-Paranaense",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_002",
+          "name": "Atletico-Mineiro",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Atletico-Mineiro_cqytsr.png",
+          "localSpriteKey": "19.Brasileirao/Atletico-Mineiro",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_003",
+          "name": "Bahia",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Bahia_nz4obm.png",
+          "localSpriteKey": "19.Brasileirao/Bahia",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_004",
+          "name": "Botafogo-FR",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Botafogo-FR_ghnl3h.png",
+          "localSpriteKey": "19.Brasileirao/Botafogo-FR",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_005",
+          "name": "Chapecoense",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Chapecoense_ewajwr.png",
+          "localSpriteKey": "19.Brasileirao/Chapecoense",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_006",
+          "name": "Corinthians",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Corinthians_y9rj3q.png",
+          "localSpriteKey": "19.Brasileirao/Corinthians",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_007",
+          "name": "Coritiba",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Coritiba_cuzvek.png",
+          "localSpriteKey": "19.Brasileirao/Coritiba",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_008",
+          "name": "Cruzeiro",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Cruzeiro_irxmeu.png",
+          "localSpriteKey": "19.Brasileirao/Cruzeiro",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_009",
+          "name": "Flamengo",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Flamengo_vwoetu.png",
+          "localSpriteKey": "19.Brasileirao/Flamengo",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_010",
+          "name": "Fluminense",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Fluminense_jjirya.png",
+          "localSpriteKey": "19.Brasileirao/Fluminense",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_011",
+          "name": "Gremio",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gremio_diypn4.png",
+          "localSpriteKey": "19.Brasileirao/Gremio",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_012",
+          "name": "Internacional",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Internacional_alntwr.png",
+          "localSpriteKey": "19.Brasileirao/Internacional",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_013",
+          "name": "Mirassol",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Mirassol_wimyzo.png",
+          "localSpriteKey": "19.Brasileirao/Mirassol",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_014",
+          "name": "Palmeiras",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Palmeiras_irnsd1.png",
+          "localSpriteKey": "19.Brasileirao/Palmeiras",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_015",
+          "name": "RB-Bragantino",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/RB-Bragantino_lmeqdw.png",
+          "localSpriteKey": "19.Brasileirao/RB-Bragantino",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_016",
+          "name": "Remo",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Remo_vayqpy.png",
+          "localSpriteKey": "19.Brasileirao/Remo",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_017",
+          "name": "Santos-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Santos-FC_r1nqlf.png",
+          "localSpriteKey": "19.Brasileirao/Santos-FC",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_018",
+          "name": "Sao-Paulo",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sao-Paulo_tl0cfm.png",
+          "localSpriteKey": "19.Brasileirao/Sao-Paulo",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_019",
+          "name": "Vasco-da-Gama",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Vasco-da-Gama_bbla3n.png",
+          "localSpriteKey": "19.Brasileirao/Vasco-da-Gama",
+          "isActive": true
+        },
+        {
+          "id": "19brasileirao_020",
+          "name": "Vitoria",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Vitoria_ufqllw.png",
+          "localSpriteKey": "19.Brasileirao/Vitoria",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "20.Liga Profesional Argentina",
+      "groupName": "20.Liga Profesional Argentina",
+      "type": 0,
+      "teams": [
+        {
+          "id": "20ligaprofesionalargentina_001",
+          "name": "Aldosivi",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Aldosivi_igeazm.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Aldosivi",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_002",
+          "name": "Argentinos-Juniors",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Argentinos-Juniors_bhprs9.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Argentinos-Juniors",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_003",
+          "name": "Atletico-Tucuman",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Atletico-Tucuman_qdohie.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Atletico-Tucuman",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_004",
+          "name": "Banfield",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Banfield_d8b5i3.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Banfield",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_005",
+          "name": "Barracas-Central",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Barracas-Central_y3zfiw.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Barracas-Central",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_006",
+          "name": "Belgrano",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Belgrano_qy4ibj.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Belgrano",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_007",
+          "name": "Boca-Juniors",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Boca-Juniors_l4zehn.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Boca-Juniors",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_008",
+          "name": "CA-Huracan",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/CA-Huracan_zfaftf.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/CA-Huracan",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_009",
+          "name": "Central-Cordoba",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Central-Cordoba_lxjufi.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Central-Cordoba",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_010",
+          "name": "Defensa-y-Justicia",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Defensa-y-Justicia_nrrla6.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Defensa-y-Justicia",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_011",
+          "name": "Deportivo-Riestra",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Deportivo-Riestra_itqhwz.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Deportivo-Riestra",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_012",
+          "name": "Estudiantes-de-La-Plata",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Estudiantes-de-La-Plata_nxnzcd.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Estudiantes-de-La-Plata",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_013",
+          "name": "Estudiantes-de-Rio-Cuarto",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Estudiantes-de-Rio-Cuarto_mpov5l.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Estudiantes-de-Rio-Cuarto",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_014",
+          "name": "Gimnasia-LP",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gimnasia-LP_iwtodp.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Gimnasia-LP",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_015",
+          "name": "Gimnasia-y-Esgrima",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gimnasia-y-Esgrima_njed10.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Gimnasia-y-Esgrima",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_016",
+          "name": "Independiente",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Independiente_s8x6df.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Independiente",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_017",
+          "name": "Independiente-Rivadavia",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Independiente-Rivadavia_uttsl4.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Independiente-Rivadavia",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_018",
+          "name": "Instituto-Cordoba",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Instituto-Cordoba_x4svps.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Instituto-Cordoba",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_019",
+          "name": "Lanus",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Lanus_dkly6k.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Lanus",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_020",
+          "name": "Newells-Old-Boys",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Newells-Old-Boys_jjveca.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Newells-Old-Boys",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_021",
+          "name": "Platense",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Platense_ttjpro.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Platense",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_022",
+          "name": "Racing-Club",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Racing-Club_pvnhjg.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Racing-Club",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_023",
+          "name": "River-Plate",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/River-Plate_egi5ch.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/River-Plate",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_024",
+          "name": "Rosario-Central",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Rosario-Central_dqk2dx.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Rosario-Central",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_025",
+          "name": "San-Lorenzo-de-Almagro",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/San-Lorenzo-de-Almagro_vbo9se.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/San-Lorenzo-de-Almagro",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_026",
+          "name": "Sarmiento",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sarmiento_gmp2ji.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Sarmiento",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_027",
+          "name": "Talleres",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Talleres_babzfd.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Talleres",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_028",
+          "name": "Tigre",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Tigre_ybgult.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Tigre",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_029",
+          "name": "Union",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Union_apkjs7.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Union",
+          "isActive": true
+        },
+        {
+          "id": "20ligaprofesionalargentina_030",
+          "name": "Velez-Sarsfield",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Velez-Sarsfield_rbdgde.png",
+          "localSpriteKey": "20.Liga Profesional Argentina/Velez-Sarsfield",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "21.J1 League",
+      "groupName": "21.J1 League",
+      "type": 0,
+      "teams": [
+        {
+          "id": "21j1league_001",
+          "name": "Avispa-Fukuoka",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Avispa-Fukuoka_ovoex0.png",
+          "localSpriteKey": "21.J1 League/Avispa-Fukuoka",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_002",
+          "name": "Cerezo-Osaka",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Cerezo-Osaka_vzzfxg.png",
+          "localSpriteKey": "21.J1 League/Cerezo-Osaka",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_003",
+          "name": "Fagiano-Okayama",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Fagiano-Okayama_gudsce.png",
+          "localSpriteKey": "21.J1 League/Fagiano-Okayama",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_004",
+          "name": "FC-Tokyo",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Tokyo_fr7n78.png",
+          "localSpriteKey": "21.J1 League/FC-Tokyo",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_005",
+          "name": "Gamba-Osaka",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gamba-Osaka_cxaxll.png",
+          "localSpriteKey": "21.J1 League/Gamba-Osaka",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_006",
+          "name": "JEF-United-Chiba",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/JEF-United-Chiba_phnhti.png",
+          "localSpriteKey": "21.J1 League/JEF-United-Chiba",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_007",
+          "name": "Kashima-Antlers",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kashima-Antlers_n7gj9l.png",
+          "localSpriteKey": "21.J1 League/Kashima-Antlers",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_008",
+          "name": "Kashiwa-Reysol",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kashiwa-Reysol_ponhcb.png",
+          "localSpriteKey": "21.J1 League/Kashiwa-Reysol",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_009",
+          "name": "Kawasaki-Frontale",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kawasaki-Frontale_fsdap9.png",
+          "localSpriteKey": "21.J1 League/Kawasaki-Frontale",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_010",
+          "name": "Kyoto-Sanga",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Kyoto-Sanga_nefols.png",
+          "localSpriteKey": "21.J1 League/Kyoto-Sanga",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_011",
+          "name": "Machida-Zelvia",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Machida-Zelvia_zj84dj.png",
+          "localSpriteKey": "21.J1 League/Machida-Zelvia",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_012",
+          "name": "Mito-HollyHock",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Mito-HollyHock_nai9ch.png",
+          "localSpriteKey": "21.J1 League/Mito-HollyHock",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_013",
+          "name": "Nagoya-Grampus",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Nagoya-Grampus_nga1y6.png",
+          "localSpriteKey": "21.J1 League/Nagoya-Grampus",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_014",
+          "name": "Sanfrecce-Hiroshima",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Sanfrecce-Hiroshima_x8c8xz.png",
+          "localSpriteKey": "21.J1 League/Sanfrecce-Hiroshima",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_015",
+          "name": "Shimizu-S-Pulse",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Shimizu-S-Pulse_zk0hdo.png",
+          "localSpriteKey": "21.J1 League/Shimizu-S-Pulse",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_016",
+          "name": "Tokyo-Verdy",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Tokyo-Verdy_d0dyx4.png",
+          "localSpriteKey": "21.J1 League/Tokyo-Verdy",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_017",
+          "name": "Urawa-Reds",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Urawa-Reds_om8kvs.png",
+          "localSpriteKey": "21.J1 League/Urawa-Reds",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_018",
+          "name": "Vissel-Kobe",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Vissel-Kobe_xwa5gl.png",
+          "localSpriteKey": "21.J1 League/Vissel-Kobe",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_019",
+          "name": "V-Varen-Nagasaki",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/V-Varen-Nagasaki_cir13a.png",
+          "localSpriteKey": "21.J1 League/V-Varen-Nagasaki",
+          "isActive": true
+        },
+        {
+          "id": "21j1league_020",
+          "name": "Yokohama-F-Marinos",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Yokohama-F-Marinos_s8nowx.png",
+          "localSpriteKey": "21.J1 League/Yokohama-F-Marinos",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "22.K League 1",
+      "groupName": "22.K League 1",
+      "type": 0,
+      "teams": [
+        {
+          "id": "22kleague1_001",
+          "name": "Bucheon-FC-1995",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Bucheon-FC-1995_elthd0.png",
+          "localSpriteKey": "22.K League 1/Bucheon-FC-1995",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_002",
+          "name": "Daejeon-Hana-Citizen",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Daejeon-Hana-Citizen_hx5qrp.png",
+          "localSpriteKey": "22.K League 1/Daejeon-Hana-Citizen",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_003",
+          "name": "FC-Anyang",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Anyang_vgvgpb.png",
+          "localSpriteKey": "22.K League 1/FC-Anyang",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_004",
+          "name": "FC-Seoul",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/FC-Seoul_xkdmq6.png",
+          "localSpriteKey": "22.K League 1/FC-Seoul",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_005",
+          "name": "Gangwon-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gangwon-FC_recvmb.png",
+          "localSpriteKey": "22.K League 1/Gangwon-FC",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_006",
+          "name": "Gimcheon-Sangmu-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gimcheon-Sangmu-FC_ivubbz.png",
+          "localSpriteKey": "22.K League 1/Gimcheon-Sangmu-FC",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_007",
+          "name": "Gwangju-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Gwangju-FC_zmov7f.png",
+          "localSpriteKey": "22.K League 1/Gwangju-FC",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_008",
+          "name": "Incheon-United",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Incheon-United_fuictp.png",
+          "localSpriteKey": "22.K League 1/Incheon-United",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_009",
+          "name": "Jeju-SK-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Jeju-SK-FC_h5rxpa.png",
+          "localSpriteKey": "22.K League 1/Jeju-SK-FC",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_010",
+          "name": "Jeonbuk",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Jeonbuk_cxnzib.png",
+          "localSpriteKey": "22.K League 1/Jeonbuk",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_011",
+          "name": "Pohang-Steelers",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Pohang-Steelers_iutput.png",
+          "localSpriteKey": "22.K League 1/Pohang-Steelers",
+          "isActive": true
+        },
+        {
+          "id": "22kleague1_012",
+          "name": "Ulsan-HD-FC",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Ulsan-HD-FC_hp5hmp.png",
+          "localSpriteKey": "22.K League 1/Ulsan-HD-FC",
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "groupId": "23.V League",
+      "groupName": "23.V League",
+      "type": 0,
+      "teams": [
+        {
+          "id": "23vleague_001",
+          "name": "Bac-Ninh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Bac-Ninh_euz31u.png",
+          "localSpriteKey": "23.V League/Bac-Ninh",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_002",
+          "name": "Cong-an-Ha-Noi",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Cong-an-Ha-Noi_nig5rk.png",
+          "localSpriteKey": "23.V League/Cong-an-Ha-Noi",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_003",
+          "name": "Cong-an-TP-Ho-Chi-Minh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Cong-an-TP-Ho-Chi-Minh_mafvtd.png",
+          "localSpriteKey": "23.V League/Cong-an-TP-Ho-Chi-Minh",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_004",
+          "name": "Hai-Phong",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Hai-Phong_xrpobf.png",
+          "localSpriteKey": "23.V League/Hai-Phong",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_005",
+          "name": "Ha-Noi",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Ha-Noi_skb4gd.png",
+          "localSpriteKey": "23.V League/Ha-Noi",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_006",
+          "name": "Hoang-Anh-Gia-Lai",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Hoang-Anh-Gia-Lai_fldxol.png",
+          "localSpriteKey": "23.V League/Hoang-Anh-Gia-Lai",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_007",
+          "name": "Hong-Linh-Ha-Tinh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Hong-Linh-Ha-Tinh_ojazfu.png",
+          "localSpriteKey": "23.V League/Hong-Linh-Ha-Tinh",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_008",
+          "name": "Ninh-Binh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Ninh-Binh_dt1hcy.png",
+          "localSpriteKey": "23.V League/Ninh-Binh",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_009",
+          "name": "SHB-Da-Nang",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/SHB-Da-Nang_ntp2uy.png",
+          "localSpriteKey": "23.V League/SHB-Da-Nang",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_010",
+          "name": "Song-Lam-Nghe-An",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Song-Lam-Nghe-An_hyf17i.png",
+          "localSpriteKey": "23.V League/Song-Lam-Nghe-An",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_011",
+          "name": "Thanh-Hoa",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Thanh-Hoa_cxnwlb.png",
+          "localSpriteKey": "23.V League/Thanh-Hoa",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_012",
+          "name": "Thanh-Pho-Dong-Nai",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Thanh-Pho-Dong-Nai_dj2qrg.png",
+          "localSpriteKey": "23.V League/Thanh-Pho-Dong-Nai",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_013",
+          "name": "The-Cong-Viettel",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/The-Cong-Viettel_zhdycl.png",
+          "localSpriteKey": "23.V League/The-Cong-Viettel",
+          "isActive": true
+        },
+        {
+          "id": "23vleague_014",
+          "name": "Thep-Xanh-Nam-Dinh",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/Thep-Xanh-Nam-Dinh_ot7i9d.png",
+          "localSpriteKey": "23.V League/Thep-Xanh-Nam-Dinh",
+          "isActive": true
+        }
+      ]
     }
   ]
 }
