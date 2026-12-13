@@ -1149,21 +1149,21 @@
         {
           "id": "07northcentralamerica_007",
           "name": "Canada",
-          "logoUrl": "",
+          "logoUrl": "https://raw.githubusercontent.com/thuynguyen123456/Giaidau/main/flags/Canada.png",
           "localSpriteKey": "07.North & Central America/Canada",
           "isActive": true
         },
         {
           "id": "07northcentralamerica_008",
           "name": "Curacao",
-          "logoUrl": "",
+          "logoUrl": "https://raw.githubusercontent.com/thuynguyen123456/Giaidau/main/flags/Curacao.png",
           "localSpriteKey": "07.North & Central America/Curacao",
           "isActive": true
         },
         {
           "id": "07northcentralamerica_009",
           "name": "Haiti",
-          "logoUrl": "",
+          "logoUrl": "https://raw.githubusercontent.com/thuynguyen123456/Giaidau/main/flags/Haiti.png",
           "localSpriteKey": "07.North & Central America/Haiti",
           "isActive": true
         }
@@ -1352,14 +1352,14 @@
         {
           "id": "09africa_015",
           "name": "Cape Verde",
-          "logoUrl": "",
+          "logoUrl": "https://raw.githubusercontent.com/thuynguyen123456/Giaidau/main/flags/Cape_Verde.png",
           "localSpriteKey": "09.Africa/Cape_Verde",
           "isActive": true
         },
         {
           "id": "09africa_016",
           "name": "DR Congo",
-          "logoUrl": "",
+          "logoUrl": "https://raw.githubusercontent.com/thuynguyen123456/Giaidau/main/flags/DR_Congo.png",
           "localSpriteKey": "09.Africa/DR_Congo",
           "isActive": true
         }
