@@ -532,30 +532,30 @@
         },
         {
           "id": "04bundesliga_013",
-          "name": "SC-Paderborn",
-          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028046/SC-Paderborn_ccww6u.png",
-          "localSpriteKey": "04.Bundesliga/SC-Paderborn",
-          "isActive": true
-        },
-        {
-          "id": "04bundesliga_014",
-          "name": "SV-Elversberg",
-          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028048/SV-Elversberg_qj4ic4.png",
-          "localSpriteKey": "04.Bundesliga/SV-Elversberg",
-          "isActive": true
-        },
-        {
-          "id": "04bundesliga_015",
           "name": "Schalke-04",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028045/Schalke-04_dlajda.png",
           "localSpriteKey": "04.Bundesliga/Schalke-04",
           "isActive": true
         },
         {
-          "id": "04bundesliga_016",
+          "id": "04bundesliga_014",
+          "name": "SC-Paderborn",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028046/SC-Paderborn_ccww6u.png",
+          "localSpriteKey": "04.Bundesliga/SC-Paderborn",
+          "isActive": true
+        },
+        {
+          "id": "04bundesliga_015",
           "name": "Stuttgart",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028047/Stuttgart_nehjqy.png",
           "localSpriteKey": "04.Bundesliga/Stuttgart",
+          "isActive": true
+        },
+        {
+          "id": "04bundesliga_016",
+          "name": "SV-Elversberg",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028048/SV-Elversberg_qj4ic4.png",
+          "localSpriteKey": "04.Bundesliga/SV-Elversberg",
           "isActive": true
         },
         {
@@ -714,7 +714,7 @@
       "teams": [
         {
           "id": "06euro_001",
-          "name": "Albanian",
+          "name": "Albania",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028376/Albanian_cih1cz.jpg",
           "localSpriteKey": "06.Euro/Albanian",
           "isActive": true
@@ -945,7 +945,7 @@
         },
         {
           "id": "06euro_034",
-          "name": "Macedonia",
+          "name": "North Macedonia",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028335/Macedonia_dapgev.png",
           "localSpriteKey": "06.Euro/Macedonia",
           "isActive": true
@@ -1057,44 +1057,44 @@
         },
         {
           "id": "06euro_050",
+          "name": "Spain",
+          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028315/spain_qoqun7.png",
+          "localSpriteKey": "06.Euro/spain",
+          "isActive": true
+        },
+        {
+          "id": "06euro_051",
           "name": "Sweden",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028314/Sweden_k0nbxi.png",
           "localSpriteKey": "06.Euro/Sweden",
           "isActive": true
         },
         {
-          "id": "06euro_051",
+          "id": "06euro_052",
           "name": "Switzerland",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028313/Switzerland_mrc8lu.png",
           "localSpriteKey": "06.Euro/Switzerland",
           "isActive": true
         },
         {
-          "id": "06euro_052",
+          "id": "06euro_053",
           "name": "Turkey",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028312/Turkey_qbkmad.png",
           "localSpriteKey": "06.Euro/Turkey",
           "isActive": true
         },
         {
-          "id": "06euro_053",
+          "id": "06euro_054",
           "name": "Ukraine",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028310/Ukraine_z6s7xx.png",
           "localSpriteKey": "06.Euro/Ukraine",
           "isActive": true
         },
         {
-          "id": "06euro_054",
+          "id": "06euro_055",
           "name": "Wales",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028309/Wales_cjypux.png",
           "localSpriteKey": "06.Euro/Wales",
-          "isActive": true
-        },
-        {
-          "id": "06euro_055",
-          "name": "spain",
-          "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028315/spain_qoqun7.png",
-          "localSpriteKey": "06.Euro/spain",
           "isActive": true
         }
       ]
@@ -1144,6 +1144,27 @@
           "name": "United States",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028442/United_States_rdnvjz.png",
           "localSpriteKey": "07.North & Central America/United_States",
+          "isActive": true
+        },
+        {
+          "id": "07northcentralamerica_007",
+          "name": "Canada",
+          "logoUrl": "",
+          "localSpriteKey": "07.North & Central America/Canada",
+          "isActive": true
+        },
+        {
+          "id": "07northcentralamerica_008",
+          "name": "Curacao",
+          "logoUrl": "",
+          "localSpriteKey": "07.North & Central America/Curacao",
+          "isActive": true
+        },
+        {
+          "id": "07northcentralamerica_009",
+          "name": "Haiti",
+          "logoUrl": "",
+          "localSpriteKey": "07.North & Central America/Haiti",
           "isActive": true
         }
       ]
@@ -1276,7 +1297,7 @@
           "id": "09africa_007",
           "name": "Ivory Coast",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028569/Ivory_Coast_afqvro.png",
-          "localSpriteKey": "09.Africa/Ivory_Coast",
+          "localSpriteKey": "09.Africa/Ivory Coast",
           "isActive": true
         },
         {
@@ -1326,6 +1347,20 @@
           "name": "Zambia",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028583/Zambia_ck9t5u.png",
           "localSpriteKey": "09.Africa/Zambia",
+          "isActive": true
+        },
+        {
+          "id": "09africa_015",
+          "name": "Cape Verde",
+          "logoUrl": "",
+          "localSpriteKey": "09.Africa/Cape_Verde",
+          "isActive": true
+        },
+        {
+          "id": "09africa_016",
+          "name": "DR Congo",
+          "logoUrl": "",
+          "localSpriteKey": "09.Africa/DR_Congo",
           "isActive": true
         }
       ]
@@ -1428,9 +1463,9 @@
         },
         {
           "id": "10asiaoceania_014",
-          "name": "South of Korean",
+          "name": "South Korea",
           "logoUrl": "https://res.cloudinary.com/dwh0dprtq/image/upload/v1786028707/South_of_Korean_r4mmas.png",
-          "localSpriteKey": "10.Asia-Oceania/South_of_Korean",
+          "localSpriteKey": "10.Asia-Oceania/South of Korean",
           "isActive": true
         },
         {
